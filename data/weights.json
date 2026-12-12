@@ -1,0 +1,21 @@
+{
+  "lenses": {
+    "trend": 11.07,
+    "momentum": 7.15,
+    "analyst": 81.23,
+    "position": 0.55
+  },
+  "thresholds": {
+    "BUY": 72.0,
+    "ACCUMULATE": 58.0,
+    "HOLD": 45.0,
+    "REDUCE": 32.0
+  },
+  "_meta": {
+    "tuned_at": "2026-12-04 09:06:27",
+    "objective": 0.002477,
+    "prev_objective": 0.002427,
+    "samples": 303,
+    "candidates_tried": 5036
+  }
+}
