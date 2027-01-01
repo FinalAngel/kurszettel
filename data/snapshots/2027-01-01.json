@@ -1,0 +1,839 @@
+{
+  "date": "2027-01-01",
+  "recs": [
+    {
+      "symbol": "AAPL",
+      "name": "Apple",
+      "region": "US",
+      "score": 66.1,
+      "verdict": "ACCUMULATE",
+      "ret_1d": -0.7794647709947422,
+      "ret_1w": -1.4893573029814644,
+      "ret_1m": -3.9465861137243152,
+      "price": 337.33,
+      "currency": "USD",
+      "upside": 3.8544256204003258,
+      "breakdown": {
+        "trend": 67,
+        "momentum": 63,
+        "position": 85,
+        "analyst": 66
+      }
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "region": "US",
+      "score": 91.8,
+      "verdict": "BUY",
+      "ret_1d": -1.0515645169395071,
+      "ret_1w": -0.6301457922100462,
+      "ret_1m": -3.8173546087314048,
+      "price": 457.31,
+      "currency": "USD",
+      "upside": 38.926472937779536,
+      "breakdown": {
+        "trend": 67,
+        "momentum": 75,
+        "position": 60,
+        "analyst": 95
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "region": "US",
+      "score": 86.1,
+      "verdict": "BUY",
+      "ret_1d": -1.3316690493987537,
+      "ret_1w": -4.2326479358101405,
+      "ret_1m": -13.92735834585258,
+      "price": 134.85,
+      "currency": "USD",
+      "upside": 71.97060400722826,
+      "breakdown": {
+        "trend": 0,
+        "momentum": 66,
+        "position": 25,
+        "analyst": 90
+      }
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet",
+      "region": "US",
+      "score": 90.1,
+      "verdict": "BUY",
+      "ret_1d": -0.2836333372068678,
+      "ret_1w": -2.822891662180904,
+      "ret_1m": -6.243753016990771,
+      "price": 281.25,
+      "currency": "USD",
+      "upside": 39.88902044444445,
+      "breakdown": {
+        "trend": 0,
+        "momentum": 72,
+        "position": 25,
+        "analyst": 94
+      }
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "region": "US",
+      "score": 91.8,
+      "verdict": "BUY",
+      "ret_1d": -0.6695141806713822,
+      "ret_1w": -1.1784516673204126,
+      "ret_1m": 2.872591325720597,
+      "price": 270.02,
+      "currency": "USD",
+      "upside": 21.177547334628155,
+      "breakdown": {
+        "trend": 100,
+        "momentum": 71,
+        "position": 85,
+        "analyst": 95
+      }
+    },
+    {
+      "symbol": "META",
+      "name": "Meta Platforms",
+      "region": "US",
+      "score": 93.6,
+      "verdict": "BUY",
+      "ret_1d": -0.2921195070068938,
+      "ret_1w": -3.7098363379774013,
+      "ret_1m": 8.512745447112668,
+      "price": 703.13,
+      "currency": "USD",
+      "upside": 19.591448830312142,
+      "breakdown": {
+        "trend": 100,
+        "momentum": 94,
+        "position": 85,
+        "analyst": 94
+      }
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "region": "US",
+      "score": 93.3,
+      "verdict": "BUY",
+      "ret_1d": -1.7374066639928576,
+      "ret_1w": -3.2027994466288234,
+      "ret_1m": 13.160364675522418,
+      "price": 386.85,
+      "currency": "USD",
+      "upside": 30.356441009092492,
+      "breakdown": {
+        "trend": 67,
+        "momentum": 82,
+        "position": 60,
+        "analyst": 96
+      }
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "region": "US",
+      "score": 92.8,
+      "verdict": "BUY",
+      "ret_1d": -1.4121113726156098,
+      "ret_1w": -4.357901688361466,
+      "ret_1m": 0.5757996204158289,
+      "price": 466.37,
+      "currency": "USD",
+      "upside": 38.138711054539144,
+      "breakdown": {
+        "trend": 67,
+        "momentum": 82,
+        "position": 85,
+        "analyst": 95
+      }
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "region": "US",
+      "score": 63.5,
+      "verdict": "ACCUMULATE",
+      "ret_1d": 0.6321880671500191,
+      "ret_1w": -1.0227904399939036,
+      "ret_1m": -8.1209070147077,
+      "price": 389.99,
+      "currency": "USD",
+      "upside": 4.457363060825759,
+      "breakdown": {
+        "trend": 100,
+        "momentum": 55,
+        "position": 85,
+        "analyst": 65
+      }
+    },
+    {
+      "symbol": "CRM",
+      "name": "Salesforce",
+      "region": "US",
+      "score": 81.5,
+      "verdict": "BUY",
+      "ret_1d": -0.274598350654065,
+      "ret_1w": -0.8257504858654285,
+      "ret_1m": -21.574376846496612,
+      "price": 152.53,
+      "currency": "USD",
+      "upside": 57.734886203025425,
+      "breakdown": {
+        "trend": 0,
+        "momentum": 38,
+        "position": 25,
+        "analyst": 89
+      }
+    },
+    {
+      "symbol": "ORCL",
+      "name": "Oracle",
+      "region": "US",
+      "score": 90.8,
+      "verdict": "BUY",
+      "ret_1d": -2.0983929570099535,
+      "ret_1w": -5.754539803817971,
+      "ret_1m": 1.6570516368833,
+      "price": 111.04,
+      "currency": "USD",
+      "upside": 83.94514437673983,
+      "breakdown": {
+        "trend": 0,
+        "momentum": 83,
+        "position": 25,
+        "analyst": 93
+      }
+    },
+    {
+      "symbol": "ADBE",
+      "name": "Adobe",
+      "region": "US",
+      "score": 63.8,
+      "verdict": "ACCUMULATE",
+      "ret_1d": 0.203183346920488,
+      "ret_1w": -1.394714056569879,
+      "ret_1m": -9.384244195878432,
+      "price": 202.2,
+      "currency": "USD",
+      "upside": 14.933013604093581,
+      "breakdown": {
+        "trend": 0,
+        "momentum": 55,
+        "position": 25,
+        "analyst": 66
+      }
+    },
+    {
+      "symbol": "NFLX",
+      "name": "Netflix",
+      "region": "US",
+      "score": 85.0,
+      "verdict": "BUY",
+      "ret_1d": 0.09634132059579414,
+      "ret_1w": -3.7220074863507535,
+      "ret_1m": 2.163224655722318,
+      "price": 62.34,
+      "currency": "USD",
+      "upside": 33.52728552494953,
+      "breakdown": {
+        "trend": 33,
+        "momentum": 84,
+        "position": 25,
+        "analyst": 86
+      }
+    },
+    {
+      "symbol": "QCOM",
+      "name": "Qualcomm",
+      "region": "US",
+      "score": 73.9,
+      "verdict": "BUY",
+      "ret_1d": -1.3093939640730579,
+      "ret_1w": -3.599490574475417,
+      "ret_1m": -7.259623555736871,
+      "price": 158.28,
+      "currency": "USD",
+      "upside": 19.321507111802738,
+      "breakdown": {
+        "trend": 0,
+        "momentum": 70,
+        "position": 40,
+        "analyst": 75
+      }
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron",
+      "region": "US",
+      "score": 84.9,
+      "verdict": "BUY",
+      "ret_1d": -2.605187787443586,
+      "ret_1w": -11.802393751509987,
+      "ret_1m": -7.046390905813659,
+      "price": 680.03,
+      "currency": "USD",
+      "upside": 83.71412234423529,
+      "breakdown": {
+        "trend": 0,
+        "momentum": 36,
+        "position": 60,
+        "analyst": 94
+      }
+    },
+    {
+      "symbol": "PLTR",
+      "name": "Palantir",
+      "region": "US",
+      "score": 76.6,
+      "verdict": "BUY",
+      "ret_1d": -1.117793022393343,
+      "ret_1w": 1.303946221047081,
+      "ret_1m": 16.610351552183488,
+      "price": 210.54,
+      "currency": "USD",
+      "upside": 6.79421828157214,
+      "breakdown": {
+        "trend": 100,
+        "momentum": 82,
+        "position": 55,
+        "analyst": 76
+      }
+    },
+    {
+      "symbol": "NOW",
+      "name": "ServiceNow",
+      "region": "US",
+      "score": 87.2,
+      "verdict": "BUY",
+      "ret_1d": 0.7529013029202059,
+      "ret_1w": 4.546612883084422,
+      "ret_1m": -9.880773235498296,
+      "price": 81.63,
+      "currency": "USD",
+      "upside": 81.04019964770008,
+      "breakdown": {
+        "trend": 0,
+        "momentum": 54,
+        "position": 25,
+        "analyst": 93
+      }
+    },
+    {
+      "symbol": "PANW",
+      "name": "Palo Alto Networks",
+      "region": "US",
+      "score": 58.8,
+      "verdict": "ACCUMULATE",
+      "ret_1d": -1.6732961611649388,
+      "ret_1w": 3.53805408592327,
+      "ret_1m": 29.328161943275077,
+      "price": 514.17,
+      "currency": "USD",
+      "upside": -15.034446871563834,
+      "breakdown": {
+        "trend": 100,
+        "momentum": 82,
+        "position": 55,
+        "analyst": 55
+      }
+    },
+    {
+      "symbol": "SNOW",
+      "name": "Snowflake",
+      "region": "US",
+      "score": 91.3,
+      "verdict": "BUY",
+      "ret_1d": 1.9257626062879618,
+      "ret_1w": 6.775891708073822,
+      "ret_1m": 4.3640686370590265,
+      "price": 312.8,
+      "currency": "USD",
+      "upside": 37.48170613249195,
+      "breakdown": {
+        "trend": 100,
+        "momentum": 74,
+        "position": 85,
+        "analyst": 94
+      }
+    },
+    {
+      "symbol": "ARM",
+      "name": "Arm Holdings",
+      "region": "US",
+      "score": 84.7,
+      "verdict": "BUY",
+      "ret_1d": -2.1892796302814377,
+      "ret_1w": -8.550110886494943,
+      "ret_1m": -4.412747023333075,
+      "price": 171.56,
+      "currency": "USD",
+      "upside": 54.409538219727274,
+      "breakdown": {
+        "trend": 0,
+        "momentum": 74,
+        "position": 40,
+        "analyst": 87
+      }
+    },
+    {
+      "symbol": "TSM",
+      "name": "TSMC (ADR)",
+      "region": "US",
+      "score": 94.5,
+      "verdict": "BUY",
+      "ret_1d": -0.6708092191011539,
+      "ret_1w": -3.0756065679305,
+      "ret_1m": -10.369531144756017,
+      "price": 339.09,
+      "currency": "USD",
+      "upside": 74.61233489471664,
+      "breakdown": {
+        "trend": 0,
+        "momentum": 66,
+        "position": 25,
+        "analyst": 100
+      }
+    },
+    {
+      "symbol": "ASML",
+      "name": "ASML (ADR)",
+      "region": "US",
+      "score": 92.4,
+      "verdict": "BUY",
+      "ret_1d": -0.9783064959305032,
+      "ret_1w": -0.7853400800310384,
+      "ret_1m": 1.6352749765478514,
+      "price": 1354.29,
+      "currency": "USD",
+      "upside": 43.19931802367045,
+      "breakdown": {
+        "trend": 0,
+        "momentum": 83,
+        "position": 40,
+        "analyst": 95
+      }
+    },
+    {
+      "symbol": "SAP",
+      "name": "SAP (ADR)",
+      "region": "US",
+      "score": 89.1,
+      "verdict": "BUY",
+      "ret_1d": -0.6967230664054136,
+      "ret_1w": 1.3430778013631572,
+      "ret_1m": -0.14595105710212275,
+      "price": 205.24,
+      "currency": "USD",
+      "upside": 38.25277353612761,
+      "breakdown": {
+        "trend": 67,
+        "momentum": 81,
+        "position": 85,
+        "analyst": 91
+      }
+    },
+    {
+      "symbol": "SPOT",
+      "name": "Spotify",
+      "region": "US",
+      "score": 65.9,
+      "verdict": "ACCUMULATE",
+      "ret_1d": 0.1830231568682228,
+      "ret_1w": 1.8409161270117824,
+      "ret_1m": -0.18075739241498745,
+      "price": 624.02,
+      "currency": "USD",
+      "upside": 1.4448431438982778,
+      "breakdown": {
+        "trend": 100,
+        "momentum": 36,
+        "position": 85,
+        "analyst": 71
+      }
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel",
+      "region": "US",
+      "score": 75.4,
+      "verdict": "BUY",
+      "ret_1d": -1.8561061388102096,
+      "ret_1w": -4.275861279717807,
+      "ret_1m": -11.22481668531725,
+      "price": 55.52,
+      "currency": "USD",
+      "upside": 56.35720332178229,
+      "breakdown": {
+        "trend": 0,
+        "momentum": 66,
+        "position": 40,
+        "analyst": 78
+      }
+    },
+    {
+      "symbol": "OXY",
+      "name": "Occidental",
+      "region": "US",
+      "score": 94.0,
+      "verdict": "BUY",
+      "ret_1d": 0.5488283775357594,
+      "ret_1w": 2.3108044596330313,
+      "ret_1m": -4.887217172229008,
+      "price": 53.13,
+      "currency": "USD",
+      "upside": 30.87842763423221,
+      "breakdown": {
+        "trend": 0,
+        "momentum": 62,
+        "position": 60,
+        "analyst": 100
+      }
+    },
+    {
+      "symbol": "LHA.DE",
+      "name": "Lufthansa",
+      "region": "EU",
+      "score": 59.6,
+      "verdict": "ACCUMULATE",
+      "ret_1d": 1.1950388721742033,
+      "ret_1w": 1.9999958818609942,
+      "ret_1m": 2.4891464833016075,
+      "price": 8.98,
+      "currency": "EUR",
+      "upside": 6.541445842538751,
+      "breakdown": {
+        "trend": 100,
+        "momentum": 62,
+        "position": 85,
+        "analyst": 59
+      }
+    },
+    {
+      "symbol": "7CD.F",
+      "name": "CD Projekt",
+      "region": "EU",
+      "score": 95.1,
+      "verdict": "BUY",
+      "ret_1d": 0.0,
+      "ret_1w": -1.77194260314536,
+      "ret_1m": 11.808715640190659,
+      "price": 68.74,
+      "currency": "EUR",
+      "upside": null,
+      "breakdown": {
+        "trend": 100,
+        "momentum": 96,
+        "position": 55
+      }
+    },
+    {
+      "symbol": "DIVIO-B.ST",
+      "name": "Divio Technologies",
+      "region": "EU",
+      "score": 79.4,
+      "verdict": "BUY",
+      "ret_1d": -1.5872988888360862,
+      "ret_1w": 2.4793423415574,
+      "ret_1m": 14.28571551194544,
+      "price": 0.05,
+      "currency": "SEK",
+      "upside": null,
+      "breakdown": {
+        "trend": 33,
+        "momentum": 82,
+        "position": 25
+      }
+    },
+    {
+      "symbol": "1810.HK",
+      "name": "Xiaomi",
+      "region": "HK",
+      "score": 94.0,
+      "verdict": "BUY",
+      "ret_1d": 1.4096112496240876,
+      "ret_1w": -0.9716666844273969,
+      "ret_1m": -4.67654236194579,
+      "price": 24.46,
+      "currency": "HKD",
+      "upside": 36.859584026929326,
+      "breakdown": {
+        "trend": 0,
+        "momentum": 62,
+        "position": 40,
+        "analyst": 100
+      }
+    },
+    {
+      "symbol": "ASML.AS",
+      "name": "ASML",
+      "region": "EU",
+      "score": 93.4,
+      "verdict": "BUY",
+      "ret_1d": -0.2004298245300351,
+      "ret_1w": 3.237637606534083,
+      "ret_1m": 5.941078198521899,
+      "price": 1294.6,
+      "currency": "EUR",
+      "upside": 53.663945428364876,
+      "breakdown": {
+        "trend": 0,
+        "momentum": 90,
+        "position": 60,
+        "analyst": 95
+      }
+    },
+    {
+      "symbol": "ADYEN.AS",
+      "name": "Adyen",
+      "region": "EU",
+      "score": 88.4,
+      "verdict": "BUY",
+      "ret_1d": -1.2489800460567135,
+      "ret_1w": -0.8322559827833809,
+      "ret_1m": -1.5706806282722474,
+      "price": 846.0,
+      "currency": "EUR",
+      "upside": 43.55150118203311,
+      "breakdown": {
+        "trend": 0,
+        "momentum": 67,
+        "position": 25,
+        "analyst": 93
+      }
+    },
+    {
+      "symbol": "SAP.DE",
+      "name": "SAP",
+      "region": "EU",
+      "score": 90.1,
+      "verdict": "BUY",
+      "ret_1d": 1.2114290192207333,
+      "ret_1w": 2.8081595682860394,
+      "ret_1m": -0.0715596964246612,
+      "price": 195.5,
+      "currency": "EUR",
+      "upside": 24.782419437340163,
+      "breakdown": {
+        "trend": 67,
+        "momentum": 81,
+        "position": 85,
+        "analyst": 92
+      }
+    },
+    {
+      "symbol": "IFX.DE",
+      "name": "Infineon",
+      "region": "EU",
+      "score": 94.4,
+      "verdict": "BUY",
+      "ret_1d": 0.5389530490425676,
+      "ret_1w": -0.7229577445367008,
+      "ret_1m": 13.669807922237375,
+      "price": 49.44,
+      "currency": "EUR",
+      "upside": 58.34934322929644,
+      "breakdown": {
+        "trend": 33,
+        "momentum": 96,
+        "position": 40,
+        "analyst": 95
+      }
+    },
+    {
+      "symbol": "STMPA.PA",
+      "name": "STMicroelectronics",
+      "region": "EU",
+      "score": 88.6,
+      "verdict": "BUY",
+      "ret_1d": 0.011879022081928703,
+      "ret_1w": 0.8140791513387757,
+      "ret_1m": 9.562839468844842,
+      "price": 42.1,
+      "currency": "EUR",
+      "upside": 48.115460581923216,
+      "breakdown": {
+        "trend": 33,
+        "momentum": 95,
+        "position": 60,
+        "analyst": 88
+      }
+    },
+    {
+      "symbol": "CAP.PA",
+      "name": "Capgemini",
+      "region": "EU",
+      "score": 80.9,
+      "verdict": "BUY",
+      "ret_1d": 0.7645259760462597,
+      "ret_1w": 3.413108048391855,
+      "ret_1m": 10.292889583060937,
+      "price": 131.8,
+      "currency": "EUR",
+      "upside": 13.538783410524502,
+      "breakdown": {
+        "trend": 100,
+        "momentum": 84,
+        "position": 85,
+        "analyst": 80
+      }
+    },
+    {
+      "symbol": "DSY.PA",
+      "name": "Dassault Syst\u00e8mes",
+      "region": "EU",
+      "score": 66.9,
+      "verdict": "ACCUMULATE",
+      "ret_1d": 0.6297213285139769,
+      "ret_1w": 2.6112957494214273,
+      "ret_1m": 7.633582490557034,
+      "price": 23.97,
+      "currency": "EUR",
+      "upside": 7.17342818482074,
+      "breakdown": {
+        "trend": 100,
+        "momentum": 92,
+        "position": 85,
+        "analyst": 62
+      }
+    },
+    {
+      "symbol": "NOKIA.HE",
+      "name": "Nokia",
+      "region": "EU",
+      "score": 80.4,
+      "verdict": "BUY",
+      "ret_1d": 1.2609373605173113,
+      "ret_1w": 1.0269566636432303,
+      "ret_1m": 13.596996476512025,
+      "price": 7.87,
+      "currency": "EUR",
+      "upside": 29.652352584184793,
+      "breakdown": {
+        "trend": 33,
+        "momentum": 96,
+        "position": 40,
+        "analyst": 78
+      }
+    },
+    {
+      "symbol": "ERIC-B.ST",
+      "name": "Ericsson",
+      "region": "EU",
+      "score": 41.6,
+      "verdict": "REDUCE",
+      "ret_1d": 0.5330950314103244,
+      "ret_1w": 2.444549255082329,
+      "ret_1m": 5.846585510559565,
+      "price": 113.15,
+      "currency": "SEK",
+      "upside": -10.914716181470219,
+      "breakdown": {
+        "trend": 100,
+        "momentum": 90,
+        "position": 85,
+        "analyst": 33
+      }
+    },
+    {
+      "symbol": "LOGN.SW",
+      "name": "Logitech",
+      "region": "CH",
+      "score": 66.2,
+      "verdict": "ACCUMULATE",
+      "ret_1d": 0.27662270384996024,
+      "ret_1w": 2.885528041454255,
+      "ret_1m": 0.5083207645753429,
+      "price": 87.0,
+      "currency": "CHF",
+      "upside": 6.135751724137939,
+      "breakdown": {
+        "trend": 100,
+        "momentum": 70,
+        "position": 85,
+        "analyst": 65
+      }
+    },
+    {
+      "symbol": "TEMN.SW",
+      "name": "Temenos",
+      "region": "CH",
+      "score": 90.0,
+      "verdict": "BUY",
+      "ret_1d": -0.33806627493842,
+      "ret_1w": 4.02258085462357,
+      "ret_1m": -6.885665789728113,
+      "price": 73.7,
+      "currency": "CHF",
+      "upside": 18.844367200600075,
+      "breakdown": {
+        "trend": 67,
+        "momentum": 49,
+        "position": 60,
+        "analyst": 97
+      }
+    },
+    {
+      "symbol": "VACN.SW",
+      "name": "VAT Group",
+      "region": "CH",
+      "score": 75.3,
+      "verdict": "BUY",
+      "ret_1d": -0.6084754216000854,
+      "ret_1w": -2.1887210103479937,
+      "ret_1m": -2.631035517568092,
+      "price": 473.7,
+      "currency": "CHF",
+      "upside": 37.73919847712328,
+      "breakdown": {
+        "trend": 0,
+        "momentum": 55,
+        "position": 40,
+        "analyst": 79
+      }
+    },
+    {
+      "symbol": "AMS.SW",
+      "name": "ams-OSRAM",
+      "region": "CH",
+      "score": 68.8,
+      "verdict": "ACCUMULATE",
+      "ret_1d": -1.042802600819659,
+      "ret_1w": -3.8399963378906277,
+      "ret_1m": 15.281331782982521,
+      "price": 18.03,
+      "currency": "CHF",
+      "upside": 9.02533694610328,
+      "breakdown": {
+        "trend": 67,
+        "momentum": 82,
+        "position": 85,
+        "analyst": 67
+      }
+    },
+    {
+      "symbol": "COTN.SW",
+      "name": "Comet Holding",
+      "region": "CH",
+      "score": 83.1,
+      "verdict": "BUY",
+      "ret_1d": -0.8752823877521854,
+      "ret_1w": -2.7897060587541933,
+      "ret_1m": -1.4503263876148642,
+      "price": 271.8,
+      "currency": "CHF",
+      "upside": 72.22222995703511,
+      "breakdown": {
+        "trend": 0,
+        "momentum": 57,
+        "position": 40,
+        "analyst": 88
+      }
+    }
+  ]
+}
